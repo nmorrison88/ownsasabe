@@ -179,7 +179,7 @@ h3{font-size:22px;letter-spacing:.02em;margin:0 0 10px}
 .articles-featured-label{font-size:28px;font-weight:400;margin-bottom:14px}
 .articles-grid{max-width:1180px;margin:36px auto 0;display:flex;flex-wrap:wrap;gap:22px;justify-content:flex-start}
 .article-card{width:150px;text-decoration:none;color:inherit}
-.article-card img{width:100%;height:110px;object-fit:cover;border:6px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.14);display:block}
+.article-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:6px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.14);display:block}
 .article-card-title{font-family:Montserrat,Arial,sans-serif;font-size:13px;line-height:1.35;color:var(--ink);margin-top:8px}
 
 /* ---------- Article page (individual article template) ---------- */
